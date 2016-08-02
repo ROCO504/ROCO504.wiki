@@ -1,4 +1,4 @@
-1. Install Arduino (if needed), FTDI drivers (if needed) and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
+1. Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
 2. Set baud rate and give unique IDs to all servos (and make a note of each). Follow steps here: 
 http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
 3. You can now daisy-chain multiple servos together, and control them via either:
