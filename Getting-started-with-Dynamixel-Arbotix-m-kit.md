@@ -2,6 +2,6 @@
 2. Set baud rate and give unique IDs to all servos (and make a note of each). Follow steps here: 
 http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
 3. You can now daisy-chain multiple servos together, and control them via one of several options:
-    * Recommended: Write ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package: http://wiki.ros.org/arbotix
+    * **Recommended:** Create your own ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package: http://wiki.ros.org/arbotix
     * Write Python code to interface with the ROS sketch on Arbotix-m
     * Write your own controller in Arduino
