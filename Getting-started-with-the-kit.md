@@ -4,4 +4,4 @@ http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynam
 3. You can now daisy-chain multiple servos together, and control them via either:
     * **Recommended:** Create your own ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package: http://wiki.ros.org/arbotix
     * Write Python code to interface with the ROS sketch on Arbotix-m via USB
-    * Write your own controller in Arduino
+    * Write your own controller in Arduino for the Arbotix-m
