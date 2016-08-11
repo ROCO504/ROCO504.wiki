@@ -1,4 +1,4 @@
-Here are the generic requirements for getting stated with the kits. 
+Here are the generic requirements for getting started with the kits. 
 
 Note that step 1 has already been done on the Ubuntu partitions in SMB303B.
 
