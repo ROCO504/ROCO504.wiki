@@ -1,4 +1,6 @@
-Here are the generic requirements for getting stated with the kits. Note that step 1 has already been done on the Ubuntu partitions in SMB303B.
+Here are the generic requirements for getting stated with the kits. 
+
+Note that step 1 has already been done on the Ubuntu partitions in SMB303B.
 
 1. Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
 2. Set baud rate and give unique IDs to all servos (and make a note of each). Follow steps here: 
