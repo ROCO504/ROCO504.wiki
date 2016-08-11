@@ -8,7 +8,7 @@ The Ubuntu partition has been setup with the following:
 * Emacs editor
 * Git (included in ROS)
 * Cmake (included in ROS)
-* Arduino (see details here: )
+* Arduino (see details here: https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B)
 * Matlab 2016a
 
 If you need to install further software please ask Martin, or a teaching assistant.
