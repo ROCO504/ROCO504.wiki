@@ -6,8 +6,9 @@ The Ubuntu partition has been setup with the following:
     * Dynamixel package: http://wiki.ros.org/dynamixel_motor
     * MoveIt! package: http://moveit.ros.org/
 * Emacs editor
-* Git (included in ROS)
-* Cmake (included in ROS)
+* Git
+* Cmake
+* OpenCV
 * Arduino (see details here: https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B)
 * Matlab 2016a
     * Robotics System Toolbox (for connecting to ROS): http://uk.mathworks.com/products/robotics/
