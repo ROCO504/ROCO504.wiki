@@ -1,1 +1,1 @@
-Welcome to the ROCO504-2016 wiki!
+Welcome to the ROCO504 wiki!
