@@ -16,4 +16,4 @@ The Ubuntu partitions have been setup with the following:
     * Robotics System Toolbox (for connecting to ROS): http://uk.mathworks.com/products/robotics/
     * Peter Corke's Robotics Toolbox: http://petercorke.com/Robotics_Toolbox.html
 
-If you need to install further software please ask Martin, or a teaching assistant.
+If you need to install further software please ask Martin, a technician, or a teaching assistant.
