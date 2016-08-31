@@ -2,7 +2,7 @@ Here are the generic requirements for getting started with the kits.
 
 Note that step 1 has already been done on the Ubuntu partitions in SMB303B.
 
-1. Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
+0. Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
 
 See https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B for information on the Arduino setup in SMB303B.
 
