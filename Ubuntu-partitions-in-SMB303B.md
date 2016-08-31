@@ -11,7 +11,7 @@ The Ubuntu partitions have been setup with the following:
 * Git
 * Cmake 2.8.12.2
 * OpenCV 2.4.8
-* Arduino 1.0.6 (see details here: https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B)
+* Arduino 1.0.6 (see details <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B"> here</a>.)
 * Matlab 2016a
     * Robotics System Toolbox (for connecting to ROS): http://uk.mathworks.com/products/robotics/
     * Peter Corke's Robotics Toolbox: http://petercorke.com/Robotics_Toolbox.html
