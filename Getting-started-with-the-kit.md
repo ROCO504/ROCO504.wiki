@@ -3,6 +3,9 @@ Here are the generic requirements for getting started with the kits.
 Note that step 1 has already been done on the Ubuntu partitions in SMB303B.
 
 1. Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
+
+See for information on the Arduino setup in SMB303B.
+
 2. Set baud rate and give unique IDs to all servos (and make a note of each). Follow steps here: 
 http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
 3. You can now daisy-chain multiple servos together, and control them via either:
