@@ -1,6 +1,6 @@
 The computers in SMB303B now dual-boot Windows and Ubuntu 14.04LTS!
 
-Simply restart the computer and select Ubuntu from the GRUB menu (second one popping up) with the arrow keys.
+Simply restart the computer and select Ubuntu from the GRUB menu with the arrow keys.
 
 The Ubuntu partition has been setup with the following:
 * Robot Operating System (ROS) Indigo
