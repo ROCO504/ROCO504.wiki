@@ -10,8 +10,8 @@ See <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B">
 http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
 3. You can now daisy-chain multiple servos together, and control them via either:
     * **Recommended:** Create your own ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package: http://wiki.ros.org/arbotix
-    * Write Python code to interface with the ROS sketch on Arbotix-m via USB
     * Control the Dynamixel servos through Matlab (and Peter Corke's toolbox): 
 http://petercorke.com/doc/robotarm.pdf
+    * Write Python code to interface with the ROS sketch on Arbotix-m via USB
     * Write your own controller in Arduino for the Arbotix-m
 4. Anxious to see the servos moving? Try uploading the 'AXSimpleTest' sketch, which should move the servo with ID 1 through its joint range. In SMB303B: File -> Sketchbook -> Arbotix Sketches -> Test Sketches -> AXSimpleTest.
