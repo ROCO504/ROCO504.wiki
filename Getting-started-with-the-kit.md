@@ -12,6 +12,6 @@ http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynam
     * **Recommended:** Create your own ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package: http://wiki.ros.org/arbotix
     * **Less coding:** Control the Dynamixel servos through Matlab (and Peter Corke's toolbox): 
 http://petercorke.com/doc/robotarm.pdf
-    * Write Python code to interface with the ROS sketch on Arbotix-m via USB
-    * Write your own controller in Arduino for the Arbotix-m
+    * **Python galore** Write Python code to interface with the ROS sketch on Arbotix-m via USB
+    * **Low-level** Write your own controller in Arduino for the Arbotix-m
 4. Anxious to see the servos moving? Try uploading the 'AXSimpleTest' sketch, which should move the servo with ID 1 through its joint range. In SMB303B: File -> Sketchbook -> Arbotix Sketches -> Test Sketches -> AXSimpleTest.
