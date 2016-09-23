@@ -2,4 +2,4 @@ The Arbotix can be used to directly setup ROS topics, to which you can send comm
 
 This is the main package: http://wiki.ros.org/arbotix
 
-In particular, this is the Python package that enables connection to ROS: http://wiki.ros.org/arbotix_python
+This is the Python package that enables connection to ROS, with information on how to set things up: http://wiki.ros.org/arbotix_python
