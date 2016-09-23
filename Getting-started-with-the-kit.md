@@ -9,7 +9,7 @@ See <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B">
 2. Set baud rate and give unique IDs to all servos (and make a note of each). Follow steps here: 
 http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
 3. You can now daisy-chain multiple servos together, and control them via either:
-    * **Recommended:** Create your own ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package: http://wiki.ros.org/arbotix
+    * **Recommended:** Create your own ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package. See more info here: https://github.com/mstoelen/ROCO504/wiki/Using-ROS-with-Arbotix
     * **Less coding:** Control the Dynamixel servos through Matlab (and Peter Corke's toolbox): 
 http://petercorke.com/doc/robotarm.pdf
     * **Python galore:** Write Python code to interface with the ROS sketch on Arbotix-m via USB
