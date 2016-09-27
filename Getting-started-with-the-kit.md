@@ -1,4 +1,4 @@
-Here are the steps for getting started with the kits. The step below has already been done on the Ubuntu partitions in SMB303B:
+The step below has already been done on the Ubuntu partitions in SMB303B:
 
 * Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
 
