@@ -5,7 +5,7 @@ Note that the step below has already been done on the Ubuntu partitions in SMB30
 * Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
     
 
-See <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B"> this</a> page for information on the Arduino setup in SMB303B.
+1. See <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B"> this</a> page for information on the Arduino setup in SMB303B.
 
 2. Set baud rate and give unique IDs to all servos (and make a note of each). 
     * Follow steps here: http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
