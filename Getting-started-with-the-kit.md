@@ -3,11 +3,13 @@ Here are the generic requirements for getting started with the kits.
 Note that the step below has already been done on the Ubuntu partitions in SMB303B.
 
 * Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
+    
 
 See <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B"> this</a> page for information on the Arduino setup in SMB303B.
 
-2. Set baud rate and give unique IDs to all servos (and make a note of each). Follow steps here: 
-http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
+2. Set baud rate and give unique IDs to all servos (and make a note of each). 
+    * Follow steps here: http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
+    * Note especially the need for flashing the Arbotix-m with the 'ROS' sketch before starting the Dynamanager
 3. You can now daisy-chain multiple servos together, and control them via either:
     * **Recommended:** Create your own ROS nodes (in Python, C, ++). Connect to the Arbotix-m via USB and publish/subscribe to topics from the Arbotix ROS package. See more info here: https://github.com/mstoelen/ROCO504/wiki/Using-ROS-with-Arbotix
     * **Less coding:** Control the Dynamixel servos through Matlab (and Peter Corke's toolbox) via USB cable: 
