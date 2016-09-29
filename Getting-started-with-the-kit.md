@@ -4,7 +4,7 @@ The step below has already been done on the Ubuntu partitions in SMB303B:
 
 For SMB303B computers start here:   
  
-1. See <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B"> this</a> page for information on the Arduino setup in SMB303B. Make sure you can launch Arduino ok.
+1. See <a href="https://github.com/mstoelen/ROCO504/wiki/Using-Arduino-in-SMB303B"> this</a> page for information on the Arduino setup in SMB303B. Make sure you can launch Arduino ok. Note: Please use version 1.0.6 of Arduino, see above link for info.
 
 2. Set baud rate and give unique IDs to all servos. 
     * Follow steps here: http://learn.trossenrobotics.com/arbotix/arbotix-getting-started/1-setting-dynamixel-ids-with-the-dynamanager.html
