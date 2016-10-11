@@ -5,3 +5,5 @@
 * The LocoKit soft quadruped construction set: http://locokit.sdu.dk
 * The minimally-actuated quadruped DemoPuppy: https://dermitza.github.io/demoPuppy/
 * Mowgli jumping robot: http://www.isi.imi.i.u-tokyo.ac.jp/~niiyama/projects/proj_mowgli_en.html
+* PneuFlex actuator tutorial: http://www.robotics.tu-berlin.de/index.php?id=pneuflex_tutorial
+* Soft Robotics Toolkit: http://softroboticstoolkit.com
