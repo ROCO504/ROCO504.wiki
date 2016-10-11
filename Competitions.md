@@ -1,0 +1,2 @@
+College Soft Robotics Design Competition 2016: http://softroboticstoolkit.com/2016-college-soft-robotics-design-competition
+RoboSoft Grand Challenge 2016: http://www.robosoftca.eu/index.php?option=com_content&view=article&id=64&Itemid=258
