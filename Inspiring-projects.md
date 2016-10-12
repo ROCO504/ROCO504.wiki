@@ -7,3 +7,4 @@
 * Mowgli jumping robot: http://www.isi.imi.i.u-tokyo.ac.jp/~niiyama/projects/proj_mowgli_en.html
 * PneuFlex actuator tutorial: http://www.robotics.tu-berlin.de/index.php?id=pneuflex_tutorial
 * Soft Robotics Toolkit: http://softroboticstoolkit.com
+* VibroBot: http://journal.frontiersin.org/article/10.3389/frobt.2016.00060/full
