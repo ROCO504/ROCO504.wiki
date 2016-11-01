@@ -8,3 +8,4 @@
 * PneuFlex actuator tutorial: http://www.robotics.tu-berlin.de/index.php?id=pneuflex_tutorial
 * Soft Robotics Toolkit: http://softroboticstoolkit.com
 * VibroBot: http://journal.frontiersin.org/article/10.3389/frobt.2016.00060/full
+* ArduSnake: http://www.iearobotics.com/wiki/index.php?title=ArduSnake:_Arduino_Modular_Snake_Robots_Library
