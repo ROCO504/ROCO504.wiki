@@ -1,4 +1,4 @@
-The computers in SMB303B now dual-boot Windows and Ubuntu 14.04LTS!
+The computers in SMB3XX (at least 303B and 307) now dual-boot Windows and Ubuntu 14.04LTS!
 
 Simply restart the computer and select Ubuntu from the GRUB menu with the arrow keys. Note that this is the second menu popping up during the boot sequence. The default is Windows.
 
