@@ -1,3 +1,5 @@
+** NOTE: Below are legacy instructions, for latest kits and ROS, see: 
+
 The step below has already been done on the Ubuntu partitions in SMB303B:
 
 * Install Arduino (if needed), FTDI drivers (if needed), and the Arbotix code for Arduino: http://learn.trossenrobotics.com/arbotix/7-arbotix-quick-start-guide
