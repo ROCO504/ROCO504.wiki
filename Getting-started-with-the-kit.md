@@ -1,4 +1,4 @@
-** NOTE: Below are legacy instructions, for latest kits and ROS, see: 
+** NOTE: Below are legacy instructions, for latest kits and ROS, see: https://github.com/ROCO504/ROCO504/wiki/DynamixelsWithROS
 
 The step below has already been done on the Ubuntu partitions in SMB303B:
 
