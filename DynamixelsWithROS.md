@@ -1,4 +1,4 @@
-Here is a basic step by step of what you need to do to get up and running with your new dynamixels:
+Here is a basic step by step of what you need to do to get up and running with your new dynamixels: https://github.com/ROCO504/ROCO504/wiki/DynamixelsWithROS
 
 Install the package:
 
